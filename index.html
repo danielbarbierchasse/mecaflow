@@ -405,6 +405,25 @@
       color: var(--mf-amber-200);
       background-color: rgba(245, 158, 11, 0.12);
     }
+/* Navigation principale : état actif vs inactif garanti */
+    nav button[id^="nav-"] {
+      background-color: var(--mf-bg-800);
+      color: var(--mf-amber-300);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+    }
+
+    nav button[id^="nav-"]:hover {
+      background-color: rgba(245, 158, 11, 0.18);
+      color: var(--mf-amber-200);
+      border-color: rgba(245, 158, 11, 0.45);
+    }
+
+    nav button[id^="nav-"].bg-amber-500 {
+      background-color: var(--mf-amber-500);
+      color: var(--mf-bg-950);
+      border-color: var(--mf-amber-400);
+      font-weight: 600;
+    }
   </style>
 </head>
 <body class="bg-slate-950 text-slate-100 min-h-screen font-sans antialiased selection:bg-amber-500/30 selection:text-amber-200">
