@@ -9,10 +9,16 @@
   "theme_color": "#dc2626",
   "icons": [
     {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%230f0f11'/%3E%3Ccircle cx='256' cy='256' r='190' fill='none' stroke='%23dc2626' stroke-width='28'/%3E%3Cpath fill='%23ffffff' d='M332 180c-22-22-56-26-82-11l45 45-31 31-45-45c-15 26-11 60 11 82 19 19 47 24 71 15l69 69c9 9 24 9 33 0l12-12c9-9 9-24 0-33l-69-69c9-24 4-52-14-72z'/%3E%3C/svg%3E",
-      "sizes": "192x192 512x512",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
