@@ -4,8 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MecaFlow — Suivi &amp; Entretien Véhicules</title>
-  <link rel="manifest" href="manifest.json" />
-  <meta name="theme-color" content="#dc2626" />
+  <meta name="theme-color" content="#f59e0b" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -73,25 +72,11 @@
       text-decoration: underline;
     }
 
-    .hidden {
-      display: none !important;
-    }
-
-    .italic {
-      font-style: italic;
-    }
-
-    .uppercase {
-      text-transform: uppercase;
-    }
-
-    .whitespace-pre-line {
-      white-space: pre-line;
-    }
-
-    .whitespace-nowrap {
-      white-space: nowrap;
-    }
+    .hidden { display: none !important; }
+    .italic { font-style: italic; }
+    .uppercase { text-transform: uppercase; }
+    .whitespace-pre-line { white-space: pre-line; }
+    .whitespace-nowrap { white-space: nowrap; }
 
     .truncate {
       overflow: hidden;
@@ -99,22 +84,19 @@
       white-space: nowrap;
     }
 
-    .shrink-0 {
-      flex-shrink: 0;
-    }
-
-    .min-w-0 {
-      min-width: 0;
-    }
+    .shrink-0 { flex-shrink: 0; }
+    .min-w-0 { min-width: 0; }
 
     .w-full { width: 100%; }
     .min-h-screen { min-height: 100vh; }
     .max-w-7xl { max-width: 80rem; }
+    .max-w-6xl { max-width: 72rem; }
     .max-w-3xl { max-width: 48rem; }
     .max-w-2xl { max-width: 42rem; }
     .max-w-sm { max-width: 24rem; }
     .max-w-\[220px\] { max-width: 220px; }
     .max-h-\[90vh\] { max-height: 90vh; }
+    .max-h-\[94vh\] { max-height: 94vh; }
     .overflow-y-auto { overflow-y: auto; }
     .overflow-x-auto { overflow-x: auto; }
 
@@ -165,7 +147,6 @@
     .space-y-6 > * + * { margin-top: 1.5rem; }
     .space-x-1 > * + * { margin-left: 0.25rem; }
 
-    /* Positionnement */
     .sticky { position: sticky; }
     .fixed { position: fixed; }
     .inset-0 { top: 0; right: 0; bottom: 0; left: 0; }
@@ -175,17 +156,18 @@
     .z-30 { z-index: 30; }
     .z-50 { z-index: 50; }
 
-    /* Flex & Grid */
     .flex { display: flex; }
     .inline-flex { display: inline-flex; }
     .grid { display: grid; }
     .flex-col { flex-direction: column; }
+    .flex-1 { flex: 1 1 0%; }
     .flex-wrap { flex-wrap: wrap; }
     .items-start { align-items: flex-start; }
     .items-center { align-items: center; }
     .items-end { align-items: flex-end; }
     .items-baseline { align-items: baseline; }
     .justify-between { justify-content: space-between; }
+    .justify-center { justify-content: center; }
     .justify-end { justify-content: flex-end; }
 
     .gap-1\.5 { gap: 0.375rem; }
@@ -219,7 +201,6 @@
       .xl\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     }
 
-    /* Couleurs de fond */
     .bg-slate-950 { background-color: var(--mf-bg-950); }
     .bg-slate-950\/80 { background-color: rgba(2, 6, 23, 0.8); }
     .bg-slate-950\/75 { background-color: rgba(2, 6, 23, 0.75); }
@@ -252,7 +233,6 @@
     .bg-emerald-500\/15 { background-color: rgba(16, 185, 129, 0.15); }
     .bg-sky-500\/15 { background-color: rgba(14, 165, 233, 0.15); }
 
-    /* Bordures, arrondis et effets */
     .border { border: 1px solid var(--mf-border-800); }
     .border-t { border-top: 1px solid var(--mf-border-800); }
     .border-b { border-bottom: 1px solid var(--mf-border-800); }
@@ -281,19 +261,11 @@
     .shadow-xl { box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.45), 0 8px 10px -6px rgba(0, 0, 0, 0.35); }
     .transition { transition: all 150ms ease; }
 
-    /* Tableaux */
-    table {
-      border-collapse: collapse;
-    }
-
+    table { border-collapse: collapse; }
     .text-left { text-align: left; }
     .text-right { text-align: right; }
+    .divide-y > * + * { border-top: 1px solid var(--mf-border-800); }
 
-    .divide-y > * + * {
-      border-top: 1px solid var(--mf-border-800);
-    }
-
-    /* Typographie */
     .text-white { color: var(--mf-white); }
     .text-slate-100 { color: var(--mf-text-100); }
     .text-slate-200 { color: var(--mf-text-200); }
@@ -361,51 +333,7 @@
     input[type="file"]::file-selector-button:hover {
       background-color: var(--mf-bg-800);
     }
-    /* Boutons de navigation secondaires (+ Intervention, + Pièce Réf.) */
-    #nav-log,
-    #nav-parts {
-      background-color: var(--mf-bg-800);
-      color: var(--mf-amber-300);
-      border: 1px solid rgba(245, 158, 11, 0.25);
-    }
 
-    #nav-log:hover,
-    #nav-parts:hover {
-      background-color: rgba(245, 158, 11, 0.18);
-      color: var(--mf-amber-200);
-      border-color: rgba(245, 158, 11, 0.45);
-    }
-
-    /* Bouton "Voir tous les véhicules" et liens d'action ambre */
-    #btn-clear-vehicle {
-      display: inline-flex;
-      align-items: center;
-      padding: 0.375rem 0.75rem;
-      border-radius: 0.75rem;
-      background-color: rgba(245, 158, 11, 0.14);
-      color: var(--mf-amber-300);
-      border: 1px solid rgba(245, 158, 11, 0.35);
-      text-decoration: none;
-    }
-
-    #btn-clear-vehicle:hover {
-      background-color: rgba(245, 158, 11, 0.24);
-      color: var(--mf-amber-200);
-    }
-
-    button.text-amber-400 {
-      color: var(--mf-amber-300);
-      background: transparent;
-      border: none;
-      padding: 0.25rem 0.5rem;
-      border-radius: 0.5rem;
-    }
-
-    button.text-amber-400:hover {
-      color: var(--mf-amber-200);
-      background-color: rgba(245, 158, 11, 0.12);
-    }
-/* Navigation principale : état actif vs inactif garanti */
     nav button[id^="nav-"] {
       background-color: var(--mf-bg-800);
       color: var(--mf-amber-300);
@@ -423,6 +351,89 @@
       color: var(--mf-bg-950);
       border-color: var(--mf-amber-400);
       font-weight: 600;
+    }
+
+    #btn-clear-vehicle {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.375rem 0.75rem;
+      border-radius: 0.75rem;
+      background-color: rgba(245, 158, 11, 0.14);
+      color: var(--mf-amber-300);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      text-decoration: none;
+    }
+
+    #btn-clear-vehicle:hover {
+      background-color: rgba(245, 158, 11, 0.24);
+      color: var(--mf-amber-200);
+    }
+
+    /* Grande modale directe de consultation de facture */
+    #invoice-modal-dialog {
+      width: min(96vw, 72rem);
+      height: min(92vh, 56rem);
+      display: flex;
+      flex-direction: column;
+      background-color: var(--mf-bg-900);
+      border: 1px solid var(--mf-border-700);
+      border-radius: 1rem;
+      padding: 1.25rem;
+      gap: 0.875rem;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.65);
+    }
+
+    #invoice-modal-stage {
+      flex: 1 1 auto;
+      min-height: 0;
+      overflow: auto;
+      background-color: #070b14;
+      border: 1px solid var(--mf-border-800);
+      border-radius: 0.75rem;
+      padding: 0.75rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 0.75rem;
+    }
+
+    #invoice-modal-stage embed.mf-pdf-embed,
+    #invoice-modal-stage object.mf-pdf-object {
+      width: 100%;
+      height: 100%;
+      min-height: 70vh;
+      border: 0;
+      border-radius: 0.5rem;
+      background-color: #111827;
+    }
+
+    #invoice-modal-stage img.mf-invoice-img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border-radius: 0.5rem;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+      margin: auto;
+    }
+
+    .mf-pdf-pages {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+      padding: 0.5rem;
+    }
+
+    .mf-pdf-page-canvas {
+      max-width: 100%;
+      height: auto;
+      border-radius: 0.5rem;
+      background-color: #ffffff;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
     }
   </style>
 </head>
@@ -457,7 +468,13 @@
       </nav>
 
       <!-- Actions de sauvegarde locale -->
-      <div class="flex items-center gap-2">
+      <div class="flex flex-wrap items-center gap-2">
+        <a href="https://www.mister-auto.com/login/" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-xl text-xs font-medium bg-slate-800 hover:bg-slate-700 text-amber-300 border border-amber-500/30 transition">
+          Mister Auto ↗
+        </a>
+        <a href="https://www.oscaro.com/" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-xl text-xs font-medium bg-slate-800 hover:bg-slate-700 text-sky-300 border border-sky-500/30 transition">
+          Oscaro ↗
+        </a>
         <button type="button" onclick="exportData()" class="px-3 py-2 rounded-xl text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition">
           Exporter JSON
         </button>
@@ -474,12 +491,10 @@
 
   <!-- Contenu principal -->
   <main class="max-w-7xl mx-auto px-4 sm:px-6 py-6 space-y-6">
-    <!-- VUE 1 : GARAGE (4 cartes cliquables + fiche complète du véhicule sélectionné) -->
+    <!-- VUE 1 : GARAGE -->
     <section id="view-garage" class="space-y-6">
-      <!-- Bandeau de résumé rapide -->
       <div id="summary-strip" class="grid grid-cols-1 sm:grid-cols-3 gap-4"></div>
 
-      <!-- Grille des 4 véhicules cliquables -->
       <div>
         <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
           <h2 class="text-sm font-semibold uppercase tracking-wider text-slate-400">
@@ -497,10 +512,8 @@
         <div id="vehicles-grid" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4"></div>
       </div>
 
-      <!-- Fiche détaillée du véhicule sélectionné -->
       <div id="vehicle-detail-panel" class="hidden space-y-6"></div>
 
-      <!-- Vue globale (quand aucun véhicule précis n'est filtré) -->
       <div id="global-overview" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 space-y-4">
           <div class="flex items-center justify-between">
@@ -520,7 +533,7 @@
       </div>
     </section>
 
-    <!-- VUE 2 : AJOUTER / MODIFIER UNE INTERVENTION (DIY OU GARAGE) -->
+    <!-- VUE 2 : AJOUTER / MODIFIER UNE INTERVENTION -->
     <section id="view-log" class="hidden max-w-3xl mx-auto bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-5">
       <div class="flex items-center justify-between border-b border-slate-800 pb-4">
         <div>
@@ -571,7 +584,6 @@
           </div>
         </div>
 
-        <!-- Réalisation : En interne (DIY) vs Garage -->
         <div class="p-4 rounded-xl bg-slate-950/80 border border-slate-800 space-y-3">
           <span class="block text-xs font-semibold text-slate-300">Réalisation de l'intervention</span>
           <div class="flex flex-wrap gap-3">
@@ -597,17 +609,31 @@
           </div>
         </div>
 
-        <!-- Prochaine échéance -->
         <div class="p-4 rounded-xl bg-slate-950/80 border border-slate-800 space-y-3">
-          <span class="block text-xs font-semibold text-slate-300">Prochaine échéance (optionnel)</span>
+          <span class="block text-xs font-semibold text-slate-300">Référence fournisseur &amp; commande</span>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
-              <label class="block text-xs font-medium text-slate-400 mb-1">Prochain kilométrage cible (km)</label>
-              <input id="int-next-km" type="number" min="0" placeholder="ex. 157500" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-sm text-white focus:outline-none focus:border-amber-500" />
+              <label class="block text-xs font-medium text-slate-300 mb-1">Fournisseur</label>
+              <input id="int-supplier" list="supplier-options" type="text" placeholder="ex. Mister Auto, Oscaro, Durand..." class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-sm text-white focus:outline-none focus:border-amber-500" />
+              <datalist id="supplier-options">
+                <option value="Mister Auto"></option>
+                <option value="Oscaro"></option>
+                <option value="Durand"></option>
+                <option value="Garage local"></option>
+                <option value="Autre"></option>
+              </datalist>
+              <div class="flex flex-wrap gap-1.5 mt-2">
+                <button type="button" onclick="setSupplierPreset('Mister Auto')" class="px-2 py-1 rounded-lg text-[11px] bg-slate-800 hover:bg-slate-700 text-amber-300 border border-slate-700 transition">Mister Auto</button>
+                <button type="button" onclick="setSupplierPreset('Oscaro')" class="px-2 py-1 rounded-lg text-[11px] bg-slate-800 hover:bg-slate-700 text-sky-300 border border-slate-700 transition">Oscaro</button>
+                <button type="button" onclick="setSupplierPreset('Durand')" class="px-2 py-1 rounded-lg text-[11px] bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition">Durand</button>
+                <button type="button" onclick="setSupplierPreset('Garage local')" class="px-2 py-1 rounded-lg text-[11px] bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition">Garage local</button>
+                <button type="button" onclick="setSupplierPreset('Autre')" class="px-2 py-1 rounded-lg text-[11px] bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 transition">Autre</button>
+              </div>
             </div>
             <div>
-              <label class="block text-xs font-medium text-slate-400 mb-1">Prochaine date cible</label>
-              <input id="int-next-date" type="date" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-sm text-white focus:outline-none focus:border-amber-500" />
+              <label class="block text-xs font-medium text-slate-300 mb-1">N° de commande</label>
+              <input id="int-order-number" type="text" placeholder="ex. Y52620821" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-sm font-mono text-white focus:outline-none focus:border-amber-500" />
+              <p class="text-[11px] text-slate-400 mt-1.5">Permet de retrouver la facture directement sur le site marchand.</p>
             </div>
           </div>
         </div>
@@ -615,29 +641,6 @@
         <div>
           <label class="block text-xs font-medium text-slate-300 mb-1.5">Détails / Pièces posées / Remarques</label>
           <textarea id="int-notes" rows="3" placeholder="ex. Huile 5W30 + filtre Purflux LS923, joint cuivre 16mm..." class="w-full rounded-xl bg-slate-950 border border-slate-700 px-3 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500"></textarea>
-        </div>
-
-        <!-- Pièce jointe : Facture (PDF ou image) -->
-        <div class="p-4 rounded-xl bg-slate-950/80 border border-slate-800 space-y-2.5">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <label for="int-invoice" class="block text-xs font-semibold text-slate-300">
-              Facture jointe (PDF ou image — optionnel)
-            </label>
-            <span class="text-[11px] text-slate-400">Conseillé &lt; 2,5 Mo</span>
-          </div>
-          <input
-            id="int-invoice"
-            type="file"
-            accept="application/pdf,image/*"
-            onchange="handleInvoiceFileChange(event)"
-            class="block w-full text-xs text-slate-300 cursor-pointer"
-          />
-          <div id="int-invoice-preview" class="hidden flex items-center justify-between gap-2 pt-1 text-xs bg-slate-900/90 border border-slate-800 rounded-xl px-3 py-2">
-            <span id="int-invoice-label" class="text-slate-200 truncate"></span>
-            <button type="button" onclick="clearFormInvoice()" class="text-rose-300 hover:text-rose-200 font-medium shrink-0">
-              Retirer
-            </button>
-          </div>
         </div>
 
         <div class="flex justify-end gap-3 pt-2">
@@ -651,7 +654,7 @@
       </form>
     </section>
 
-    <!-- VUE 3 : AJOUTER / MODIFIER UNE RÉFÉRENCE DE PIÈCE (COMMANDES RÉCURRENTES) -->
+    <!-- VUE 3 : AJOUTER / MODIFIER UNE RÉFÉRENCE DE PIÈCE -->
     <section id="view-parts" class="hidden max-w-3xl mx-auto bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-5">
       <div class="flex items-center justify-between border-b border-slate-800 pb-4">
         <div>
@@ -809,78 +812,145 @@
   </div>
 
   <script>
-    // Clé de stockage local dédiée à MecaFlow
-    const STORAGE_KEY = 'mecaflow_data_v2';
+    const STORAGE_KEY = 'mecaflow_data_v4';
 
-    // Données initiales par défaut pour les 4 véhicules
     const DEFAULT_DATA = {
-      selectedVehicleId: null,
+      selectedVehicleId: 'veh-4',
       vehicles: [
         {
           id: 'veh-1',
-          name: 'Voiture Principale',
+          name: 'SCENIC',
           icon: '🚗',
-          model: '',
-          plate: '',
-          km: 0,
-          ctDate: '',
-          nextOilKm: 0,
-          oilSpec: '',
+          model: 'scenic iv 1.3L 140CV',
+          plate: 'FG108HP',
+          km: 67700,
+          ctDate: '2028-08-25',
+          nextOilKm: 80000,
+          oilSpec: '5W30 — RN17',
           notes: ''
         },
         {
           id: 'veh-2',
-          name: 'Voiture Secondaire',
-          icon: '🚙',
-          model: '',
-          plate: '',
-          km: 0,
-          ctDate: '',
-          nextOilKm: 0,
-          oilSpec: '',
+          name: 'FIAT',
+          icon: '🚗',
+          model: 'idea 1.2L ess',
+          plate: 'CY-739-EY',
+          km: 129700,
+          ctDate: '2027-10-08',
+          nextOilKm: 130000,
+          oilSpec: '5W40',
           notes: ''
         },
         {
           id: 'veh-3',
-          name: 'Scooter',
+          name: 'FORZA',
           icon: '🛵',
-          model: '',
-          plate: '',
-          km: 0,
+          model: 'honda forza 125',
+          plate: 'FX-421-LK',
+          km: 6700,
           ctDate: '',
-          nextOilKm: 0,
-          oilSpec: '',
+          nextOilKm: 12000,
+          oilSpec: '10W30 Moto',
           notes: ''
         },
         {
           id: 'veh-4',
-          name: 'Fourgon Aménagé',
+          name: 'MARCEL',
           icon: '🚐',
-          model: '',
-          plate: '',
-          km: 0,
+          model: 'jumper 2.2L HDI',
+          plate: 'BV-382-YF',
+          km: 164100,
           ctDate: '',
-          nextOilKm: 0,
-          oilSpec: '',
-          notes: ''
+          nextOilKm: 175000,
+          oilSpec: '5W30 — C2',
+          notes: 'Fourgon aménagé'
         }
       ],
-      interventions: [],
+      interventions: [
+        {
+          id: 'int-marcel-1',
+          vehicleId: 'veh-4',
+          date: '2026-04-02',
+          km: 161000,
+          type: 'Vidange & Filtres',
+          cost: 120,
+          executor: 'diy',
+          garageName: '',
+          garageAddress: '',
+          supplier: 'Mister Auto',
+          orderNumber: 'Y52620821',
+          nextKm: 175000,
+          nextDate: '2027-04-02',
+          notes: 'Vidange filtre + habitacle + plaquettes avant + Bardahl.'
+        },
+        {
+          id: 'int-marcel-2',
+          vehicleId: 'veh-4',
+          date: '2025-10-08',
+          km: 160000,
+          type: 'Autre',
+          cost: 47,
+          executor: 'diy',
+          garageName: '',
+          garageAddress: '',
+          supplier: 'Mister Auto',
+          orderNumber: 'Y25886021',
+          nextKm: 0,
+          nextDate: '',
+          notes: 'Remplacement feu arrière droit.'
+        },
+        {
+          id: 'int-marcel-3',
+          vehicleId: 'veh-4',
+          date: '2025-06-14',
+          km: 159800,
+          type: 'Autre',
+          cost: 50,
+          executor: 'diy',
+          garageName: '',
+          garageAddress: '',
+          supplier: 'Mister Auto',
+          orderNumber: 'Y51704357',
+          nextKm: 0,
+          nextDate: '',
+          notes: 'Remplacement pare-chocs avant droit.'
+        }
+      ],
       parts: []
     };
 
+    function sanitizeIntervention(item) {
+      if (!item || typeof item !== 'object') return null;
+      const {
+        invoice,
+        pdfName,
+        pdfData,
+        pdfBase64,
+        pdfUrl,
+        attachment,
+        attachments,
+        ...clean
+      } = item;
+      return {
+        ...clean,
+        supplier: typeof clean.supplier === 'string' ? clean.supplier : '',
+        orderNumber: typeof clean.orderNumber === 'string' ? clean.orderNumber : ''
+      };
+    }
+
     let state = loadState();
 
-    // Chargement sécurisé depuis localStorage
     function loadState() {
       try {
-        const raw = localStorage.getItem(STORAGE_KEY);
+        const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('mecaflow_data_v3');
         if (!raw) return structuredClone(DEFAULT_DATA);
         const parsed = JSON.parse(raw);
         return {
-          selectedVehicleId: parsed.selectedVehicleId || null,
+          selectedVehicleId: parsed.selectedVehicleId || 'veh-4',
           vehicles: Array.isArray(parsed.vehicles) && parsed.vehicles.length ? parsed.vehicles : structuredClone(DEFAULT_DATA.vehicles),
-          interventions: Array.isArray(parsed.interventions) ? parsed.interventions : [],
+          interventions: Array.isArray(parsed.interventions)
+            ? parsed.interventions.map(sanitizeIntervention).filter(Boolean)
+            : [],
           parts: Array.isArray(parsed.parts) ? parsed.parts : []
         };
       } catch (err) {
@@ -889,7 +959,6 @@
       }
     }
 
-    // Sauvegarde automatique dans localStorage
     function saveState() {
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
@@ -898,7 +967,6 @@
       }
     }
 
-    // Affichage d'une notification non bloquante
     function showToast(message) {
       const toast = document.getElementById('toast');
       if (!toast) return;
@@ -910,7 +978,6 @@
       }, 2800);
     }
 
-    // Changement de vue principale
     function setView(viewName) {
       ['garage', 'log', 'parts'].forEach((v) => {
         const section = document.getElementById('view-' + v);
@@ -939,7 +1006,6 @@
       }
     }
 
-    // Sélection d'un véhicule depuis sa carte pour filtrer et afficher toutes ses infos
     function selectVehicle(vehicleId) {
       state.selectedVehicleId = vehicleId;
       saveState();
@@ -947,7 +1013,6 @@
       renderGarage();
     }
 
-    // Remplit un <select> avec la liste des véhicules
     function populateVehicleSelect(selectId, selectedId) {
       const select = document.getElementById(selectId);
       if (!select) return;
@@ -956,7 +1021,6 @@
         .join('');
     }
 
-    // Affiche ou masque les champs Nom & Adresse du garage selon le choix DIY / Garage
     function toggleGarageFields() {
       const executor = document.querySelector('input[name="int-executor"]:checked')?.value || 'diy';
       const garageFields = document.getElementById('garage-fields');
@@ -971,7 +1035,6 @@
       }
     }
 
-    // Calcule l'état d'une échéance kilométrique ou calendaire
     function getCtStatus(ctDate) {
       if (!ctDate) return { label: 'CT non renseigné', tone: 'text-slate-400 bg-slate-800/80 border-slate-700' };
       const today = new Date();
@@ -992,7 +1055,6 @@
       return { label: `Vidange : ${Number(veh.nextOilKm).toLocaleString('fr-FR')} km`, tone: 'text-emerald-300 bg-emerald-500/15 border-emerald-500/30' };
     }
 
-    // Rendu principal de la vue Garage
     function renderGarage() {
       const selectedVeh = state.vehicles.find((v) => v.id === state.selectedVehicleId) || null;
       const clearBtn = document.getElementById('btn-clear-vehicle');
@@ -1019,7 +1081,6 @@
       }
     }
 
-    // Bandeau de synthèse en haut
     function renderSummaryStrip(selectedVeh) {
       const strip = document.getElementById('summary-strip');
       if (!strip) return;
@@ -1055,7 +1116,6 @@
       `;
     }
 
-    // Grille des 4 cartes véhicules cliquables
     function renderVehiclesGrid(selectedVeh) {
       const grid = document.getElementById('vehicles-grid');
       if (!grid) return;
@@ -1119,7 +1179,6 @@
         .join('');
     }
 
-    // Fiche détaillée complète du véhicule cliqué
     function renderVehicleDetail(veh) {
       const panel = document.getElementById('vehicle-detail-panel');
       if (!panel) return;
@@ -1133,7 +1192,6 @@
 
       panel.innerHTML = `
         <div class="bg-slate-900 border border-amber-500/40 rounded-2xl p-6 space-y-6">
-          <!-- En-tête fiche véhicule + actions rapides -->
           <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-800 pb-4">
             <div class="flex items-center gap-3.5">
               <div class="text-3xl w-14 h-14 rounded-2xl bg-slate-950 border border-slate-800 flex items-center justify-center">${escapeHtml(veh.icon || '🚗')}</div>
@@ -1162,7 +1220,6 @@
             </div>
           </div>
 
-          <!-- Bloc Échéances & Spécifications techniques -->
           <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
             <div class="bg-slate-950/70 border border-slate-800 rounded-xl p-4 space-y-2">
               <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Échéances</div>
@@ -1173,16 +1230,15 @@
 
             <div class="bg-slate-950/70 border border-slate-800 rounded-xl p-4 space-y-2">
               <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Huile &amp; Vidange</div>
-              <p class="text-sm text-slate-200">${veh.oilSpec ? escapeHtml(veh.oilSpec) : '<span class="text-slate-500 italic">Non renseigné (ex. 5W30, contenance, couple)</span>'}</p>
+              <p class="text-sm text-slate-200">${veh.oilSpec ? escapeHtml(veh.oilSpec) : '<span class="text-slate-500 italic">Non renseigné</span>'}</p>
             </div>
 
             <div class="bg-slate-950/70 border border-slate-800 rounded-xl p-4 space-y-2">
               <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Notes techniques</div>
-              <p class="text-sm text-slate-300 whitespace-pre-line">${veh.notes ? escapeHtml(veh.notes) : '<span class="text-slate-500 italic">Aucune note enregistrée pour ce véhicule.</span>'}</p>
+              <p class="text-sm text-slate-300 whitespace-pre-line">${veh.notes ? escapeHtml(veh.notes) : '<span class="text-slate-500 italic">Aucune note enregistrée.</span>'}</p>
             </div>
           </div>
 
-          <!-- Bloc Références de pièces (Mister Auto / Commandes) -->
           <div class="space-y-3">
             <div class="flex items-center justify-between">
               <h3 class="text-base font-bold text-white">Références de pièces (commandes récurrentes)</h3>
@@ -1243,32 +1299,45 @@
             }
           </div>
 
-          <!-- Bloc Historique des interventions (DIY & Garage) -->
           <div class="space-y-3">
             <div class="flex items-center justify-between">
               <h3 class="text-base font-bold text-white">Historique des interventions</h3>
               <span class="text-xs text-slate-400">${vehInts.length} opération(s)</span>
             </div>
-
             ${
               vehInts.length === 0
-                ? `<div class="rounded-xl bg-slate-950/60 border border-slate-800 p-4 text-sm text-slate-400">
-                    Aucune intervention enregistrée pour ce véhicule.
-                   </div>`
-                : `<div class="space-y-3">
-                    ${vehInts.map((item) => renderInterventionCard(item, false)).join('')}
-                   </div>`
+                ? `<div class="rounded-xl bg-slate-950/60 border border-slate-800 p-4 text-sm text-slate-400">Aucune intervention enregistrée pour ${escapeHtml(veh.name)}.</div>`
+                : `<div class="space-y-2.5">${vehInts.map((item) => renderInterventionCard(item, false)).join('')}</div>`
             }
           </div>
         </div>
       `;
     }
 
-    // Carte d'une intervention (avec distinction En interne vs Garage + nom/adresse/date)
+    function getSupplierUrl(supplier) {
+      const normalized = String(supplier || '').trim().toLowerCase();
+      if (normalized.includes('mister') || normalized.includes('auto')) {
+        return { url: 'https://www.mister-auto.com/login/', label: 'Ouvrir Mister Auto ↗' };
+      }
+      if (normalized.includes('oscaro')) {
+        return { url: 'https://www.oscaro.com/', label: 'Ouvrir Oscaro ↗' };
+      }
+      return null;
+    }
+
+    function setSupplierPreset(value) {
+      const input = document.getElementById('int-supplier');
+      if (input) {
+        input.value = value;
+        input.focus();
+      }
+    }
+
     function renderInterventionCard(item, showVehicleName) {
       const veh = state.vehicles.find((v) => v.id === item.vehicleId);
       const isGarage = item.executor === 'garage';
       const dateFr = item.date ? new Date(item.date + 'T00:00:00').toLocaleDateString('fr-FR') : 'Date inconnue';
+      const supplierLink = getSupplierUrl(item.supplier);
 
       return `
         <div class="rounded-xl bg-slate-950/75 border border-slate-800 p-4 flex flex-col sm:flex-row sm:items-start justify-between gap-3">
@@ -1311,14 +1380,26 @@
             ${item.cost ? `<p class="text-xs text-slate-400">Coût : <span class="text-slate-200 font-medium">${formatEuro(item.cost)}</span></p>` : ''}
 
             ${
-              item.invoice && item.invoice.dataUrl
+              item.supplier || item.orderNumber
                 ? `<div class="pt-1 flex flex-wrap items-center gap-2">
-                    <button type="button" onclick="openInvoice('${escapeHtml(item.id)}')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-500/30 transition">
-                      <span>📄 Facture : ${escapeHtml(item.invoice.name || 'document')}</span>
-                    </button>
-                    <button type="button" onclick="downloadInvoice('${escapeHtml(item.id)}')" class="px-2.5 py-1.5 rounded-lg text-xs bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition">
-                      Télécharger
-                    </button>
+                    ${item.supplier ? `<span class="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-800 text-slate-200 border border-slate-700">Fournisseur : ${escapeHtml(item.supplier)}</span>` : ''}
+                    ${
+                      item.orderNumber
+                        ? `<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-mono bg-amber-500/15 text-amber-300 border border-amber-500/30">
+                            N° ${escapeHtml(item.orderNumber)}
+                          </span>
+                          <button type="button" onclick="copyText('${escapeHtml(item.orderNumber)}')" class="px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition">
+                            Copier réf.
+                          </button>`
+                        : ''
+                    }
+                    ${
+                      supplierLink
+                        ? `<a href="${supplierLink.url}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg text-xs font-medium bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-500/30 transition">
+                            ${supplierLink.label}
+                          </a>`
+                        : ''
+                    }
                   </div>`
                 : ''
             }
@@ -1336,30 +1417,30 @@
       `;
     }
 
-    // Vue globale : échéances de tous les véhicules et panier pièces à commander
     function renderGlobalOverview() {
       const deadlinesEl = document.getElementById('global-deadlines');
       const cartEl = document.getElementById('global-cart');
       const cartTotalEl = document.getElementById('global-cart-total');
 
       if (deadlinesEl) {
-        const items = state.vehicles.map((veh) => {
-          const oil = getOilStatus(veh);
-          const ct = getCtStatus(veh.ctDate);
-          return `
-            <div onclick="selectVehicle('${escapeHtml(veh.id)}')" class="cursor-pointer rounded-xl bg-slate-950/70 hover:bg-slate-950 border border-slate-800 hover:border-slate-700 p-3.5 transition space-y-2">
-              <div class="flex items-center justify-between">
-                <span class="text-sm font-semibold text-white">${escapeHtml(veh.icon || '🚗')} ${escapeHtml(veh.name)}</span>
-                <span class="text-xs text-slate-400">${Number(veh.km || 0).toLocaleString('fr-FR')} km</span>
+        deadlinesEl.innerHTML = state.vehicles
+          .map((veh) => {
+            const oil = getOilStatus(veh);
+            const ct = getCtStatus(veh.ctDate);
+            return `
+              <div onclick="selectVehicle('${escapeHtml(veh.id)}')" class="cursor-pointer rounded-xl bg-slate-950/70 hover:bg-slate-950 border border-slate-800 hover:border-slate-700 p-3.5 transition space-y-2">
+                <div class="flex items-center justify-between">
+                  <span class="text-sm font-semibold text-white">${escapeHtml(veh.icon || '🚗')} ${escapeHtml(veh.name)}</span>
+                  <span class="text-xs text-slate-400">${Number(veh.km || 0).toLocaleString('fr-FR')} km</span>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                  <span class="text-xs px-2 py-1 rounded-lg border ${oil.tone}">${escapeHtml(oil.label)}</span>
+                  <span class="text-xs px-2 py-1 rounded-lg border ${ct.tone}">${escapeHtml(ct.label)}</span>
+                </div>
               </div>
-              <div class="flex flex-wrap gap-2">
-                <span class="text-xs px-2 py-1 rounded-lg border ${oil.tone}">${escapeHtml(oil.label)}</span>
-                <span class="text-xs px-2 py-1 rounded-lg border ${ct.tone}">${escapeHtml(ct.label)}</span>
-              </div>
-            </div>
-          `;
-        });
-        deadlinesEl.innerHTML = items.join('');
+            `;
+          })
+          .join('');
       }
 
       const toOrder = state.parts.filter((p) => p.toOrder);
@@ -1396,7 +1477,6 @@
       }
     }
 
-    // Ouverture modale édition véhicule (ou ajout d'un nouveau véhicule)
     function openAddVehicleModal() {
       document.getElementById('vehicle-modal-title').textContent = 'Ajouter un véhicule';
       document.getElementById('vehicle-edit-form').reset();
@@ -1488,10 +1568,7 @@
       if (!payload.name) return;
 
       if (!id) {
-        const newVeh = {
-          id: 'veh-' + Date.now(),
-          ...payload
-        };
+        const newVeh = { id: 'veh-' + Date.now(), ...payload };
         state.vehicles.push(newVeh);
         state.selectedVehicleId = newVeh.id;
         saveState();
@@ -1511,9 +1588,121 @@
       showToast('Informations du véhicule mises à jour');
     }
 
-    // Préparation formulaire intervention
+    // Gestion des factures (Blob URL + rendu direct + fallback PDF.js)
     let currentFormInvoice = null;
-    const MAX_INVOICE_BYTES = 2.5 * 1024 * 1024; // 2,5 Mo pour garder la sauvegarde locale fluide
+    let activeInvoiceBlobUrl = null;
+    let activeInvoiceInterventionId = null;
+    let pdfJsLoadPromise = null;
+    const MAX_INVOICE_BYTES = 2.5 * 1024 * 1024;
+
+    function dataUrlToBlob(dataUrl, fallbackType = 'application/octet-stream') {
+      try {
+        if (!dataUrl || typeof dataUrl !== 'string') return null;
+        const parts = dataUrl.split(',');
+        if (parts.length < 2) return null;
+        const mimeMatch = parts[0].match(/data:([^;]+);base64/i);
+        const mimeType = (mimeMatch && mimeMatch[1]) ? mimeMatch[1] : fallbackType;
+        const byteString = atob(parts[1]);
+        const len = byteString.length;
+        const bytes = new Uint8Array(len);
+        for (let i = 0; i < len; i++) {
+          bytes[i] = byteString.charCodeAt(i);
+        }
+        return new Blob([bytes], { type: mimeType });
+      } catch (err) {
+        console.error('Erreur dataUrlToBlob:', err);
+        return null;
+      }
+    }
+
+    function revokeActiveInvoiceBlobUrl() {
+      if (activeInvoiceBlobUrl) {
+        try {
+          URL.revokeObjectURL(activeInvoiceBlobUrl);
+        } catch (err) {
+          console.warn('Revoke URL:', err);
+        }
+        activeInvoiceBlobUrl = null;
+      }
+    }
+
+    function loadPdfJsScript() {
+      if (window.pdfjsLib) return Promise.resolve(window.pdfjsLib);
+      if (pdfJsLoadPromise) return pdfJsLoadPromise;
+
+      const urls = [
+        'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js',
+        'https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js'
+      ];
+
+      pdfJsLoadPromise = new Promise((resolve, reject) => {
+        let index = 0;
+        const tryNext = () => {
+          if (index >= urls.length) {
+            reject(new Error('PDF.js indisponible hors ligne ou bloqué'));
+            return;
+          }
+          const url = urls[index++];
+          const script = document.createElement('script');
+          script.src = url;
+          script.async = true;
+          script.onload = () => {
+            if (window.pdfjsLib) {
+              const workerBase = url.replace(/pdf\.min\.js$/, 'pdf.worker.min.js');
+              window.pdfjsLib.GlobalWorkerOptions.workerSrc = workerBase;
+              resolve(window.pdfjsLib);
+            } else {
+              tryNext();
+            }
+          };
+          script.onerror = tryNext;
+          document.head.appendChild(script);
+        };
+        tryNext();
+      });
+
+      return pdfJsLoadPromise;
+    }
+
+    async function renderPdfWithPdfJs(blob, stageEl, statusEl) {
+      try {
+        const pdfjsLib = await loadPdfJsScript();
+        const arrayBuffer = await blob.arrayBuffer();
+        const loadingTask = pdfjsLib.getDocument({ data: arrayBuffer });
+        const pdfDoc = await loadingTask.promise;
+
+        const pagesWrap = document.createElement('div');
+        pagesWrap.className = 'mf-pdf-pages';
+        stageEl.innerHTML = '';
+        stageEl.appendChild(pagesWrap);
+
+        const maxPages = Math.min(pdfDoc.numPages, 15);
+        for (let pageNum = 1; pageNum <= maxPages; pageNum++) {
+          const page = await pdfDoc.getPage(pageNum);
+          const containerWidth = Math.max(320, stageEl.clientWidth - 48);
+          const unscaledViewport = page.getViewport({ scale: 1 });
+          const scale = Math.min(2.0, Math.max(1.0, containerWidth / unscaledViewport.width));
+          const viewport = page.getViewport({ scale });
+
+          const canvas = document.createElement('canvas');
+          canvas.className = 'mf-pdf-page-canvas';
+          const ctx = canvas.getContext('2d');
+          canvas.width = Math.floor(viewport.width);
+          canvas.height = Math.floor(viewport.height);
+
+          await page.render({ canvasContext: ctx, viewport }).promise;
+          pagesWrap.appendChild(canvas);
+        }
+
+        if (statusEl) {
+          statusEl.firstElementChild.textContent = `Rendu PDF.js (${pdfDoc.numPages} page${pdfDoc.numPages > 1 ? 's' : ''}) • Mémoire libérée à la fermeture.`;
+        }
+        return true;
+      } catch (err) {
+        console.warn('Fallback PDF.js échoué:', err);
+        return false;
+      }
+    }
 
     function renderInvoiceFormPreview() {
       const preview = document.getElementById('int-invoice-preview');
@@ -1550,7 +1739,7 @@
       reader.onload = function (e) {
         currentFormInvoice = {
           name: file.name,
-          type: file.type || 'application/octet-stream',
+          type: file.type || (file.name.toLowerCase().endsWith('.pdf') ? 'application/pdf' : 'application/octet-stream'),
           size: file.size,
           dataUrl: e.target.result
         };
@@ -1563,41 +1752,125 @@
       reader.readAsDataURL(file);
     }
 
-    function openInvoice(interventionId) {
+    async function openInvoice(interventionId) {
       const item = state.interventions.find((i) => i.id === interventionId);
       if (!item || !item.invoice || !item.invoice.dataUrl) {
         showToast('Aucune facture trouvée sur cette intervention');
         return;
       }
-      try {
-        const win = window.open('', '_blank', 'noopener,noreferrer');
-        if (!win) {
-          downloadInvoice(interventionId);
-          return;
-        }
-        const safeTitle = escapeHtml(item.invoice.name || 'Facture');
-        const safeUrl = item.invoice.dataUrl;
-        if ((item.invoice.type || '').startsWith('image/')) {
-          win.document.write(`<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><title>${safeTitle}</title><style>body{margin:0;background:#090d16;display:flex;justify-content:center;align-items:center;min-height:100vh}img{max-width:100%;height:auto;box-shadow:0 10px 30px rgba(0,0,0,.5)}</style></head><body><img src="${safeUrl}" alt="${safeTitle}" /></body></html>`);
-        } else {
-          win.document.write(`<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><title>${safeTitle}</title><style>html,body,iframe{margin:0;padding:0;width:100%;height:100%;border:0;background:#090d16}</style></head><body><iframe src="${safeUrl}"></iframe></body></html>`);
-        }
-        win.document.close();
-      } catch (err) {
+
+      revokeActiveInvoiceBlobUrl();
+      activeInvoiceInterventionId = interventionId;
+
+      const inv = item.invoice;
+      const isPdf = inv.type === 'application/pdf' || (inv.name || '').toLowerCase().endsWith('.pdf') || inv.dataUrl.startsWith('data:application/pdf');
+      const mimeType = inv.type || (isPdf ? 'application/pdf' : 'application/octet-stream');
+      const blob = dataUrlToBlob(inv.dataUrl, mimeType);
+
+      if (!blob) {
+        showToast('Impossible de préparer l’aperçu : téléchargement lancé');
         downloadInvoice(interventionId);
+        return;
       }
+
+      activeInvoiceBlobUrl = URL.createObjectURL(blob);
+
+      const modal = document.getElementById('invoice-modal');
+      const titleEl = document.getElementById('invoice-modal-title');
+      const metaEl = document.getElementById('invoice-modal-meta');
+      const stageEl = document.getElementById('invoice-modal-stage');
+      const statusEl = document.getElementById('invoice-modal-status');
+
+      if (titleEl) titleEl.textContent = inv.name || 'Facture';
+      if (metaEl) {
+        const sizeKb = inv.size ? `${Math.round(inv.size / 1024)} Ko` : `${Math.max(1, Math.round(blob.size / 1024))} Ko`;
+        metaEl.textContent = `${mimeType} • ${sizeKb}`;
+      }
+
+      if (stageEl) {
+        const safeUrl = activeInvoiceBlobUrl;
+        const safeTitle = escapeHtml(inv.name || 'Facture');
+
+        if (mimeType.startsWith('image/')) {
+          stageEl.innerHTML = `<img src="${safeUrl}" alt="${safeTitle}" class="mf-invoice-img" />`;
+          if (statusEl) {
+            statusEl.firstElementChild.innerHTML = 'Aperçu image direct via Blob URL • Mémoire libérée à la fermeture.';
+          }
+        } else if (isPdf) {
+          stageEl.innerHTML = `
+            <embed src="${safeUrl}#toolbar=1&navpanes=0" type="application/pdf" class="mf-pdf-embed" />
+            <object data="${safeUrl}#toolbar=1&navpanes=0" type="application/pdf" class="mf-pdf-object hidden">
+              <p class="text-sm text-slate-300 p-4">Lecteur PDF intégré indisponible.</p>
+            </object>
+          `;
+          if (statusEl) {
+            statusEl.firstElementChild.innerHTML = 'Chargement du PDF via Blob URL... Bascule auto sur PDF.js si le lecteur intégré est bloqué.';
+          }
+
+          // Vérification rapide : si le navigateur bloque l'embed ou n'a pas de viewer PDF natif, bascule sur PDF.js
+          setTimeout(async () => {
+            if (activeInvoiceInterventionId !== interventionId || !activeInvoiceBlobUrl) return;
+            const embedEl = stageEl.querySelector('embed');
+            const rect = embedEl ? embedEl.getBoundingClientRect() : null;
+            const isWebViewWithoutPdfPlugin = !navigator.pdfViewerEnabled && (!rect || rect.height < 120);
+
+            if (isWebViewWithoutPdfPlugin) {
+              const rendered = await renderPdfWithPdfJs(blob, stageEl, statusEl);
+              if (!rendered && stageEl) {
+                stageEl.innerHTML = `
+                  <div class="p-6 text-center space-y-3 my-auto">
+                    <p class="text-sm text-slate-200 font-medium">Aperçu PDF bloqué hors ligne ou par ce navigateur.</p>
+                    <p class="text-xs text-slate-400">Clique sur « Télécharger » ci-dessus pour ouvrir le fichier avec ton lecteur PDF.</p>
+                  </div>
+                `;
+              }
+            }
+          }, 450);
+        } else {
+          stageEl.innerHTML = `
+            <div class="p-6 text-center space-y-3 my-auto">
+              <p class="text-sm text-slate-200">Aperçu direct non disponible pour ce type de fichier (${escapeHtml(mimeType)}).</p>
+              <button type="button" onclick="downloadCurrentInvoice()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-amber-500 text-slate-950">
+                Télécharger la facture
+              </button>
+            </div>
+          `;
+        }
+      }
+
+      if (modal) modal.classList.remove('hidden');
+    }
+
+    function downloadCurrentInvoice() {
+      if (activeInvoiceInterventionId) {
+        downloadInvoice(activeInvoiceInterventionId);
+      }
+    }
+
+    function closeInvoiceModal() {
+      const modal = document.getElementById('invoice-modal');
+      const stageEl = document.getElementById('invoice-modal-stage');
+      if (modal) modal.classList.add('hidden');
+      if (stageEl) stageEl.innerHTML = '';
+      revokeActiveInvoiceBlobUrl();
+      activeInvoiceInterventionId = null;
     }
 
     function downloadInvoice(interventionId) {
       const item = state.interventions.find((i) => i.id === interventionId);
       if (!item || !item.invoice || !item.invoice.dataUrl) return;
       try {
+        const blob = dataUrlToBlob(item.invoice.dataUrl, item.invoice.type || 'application/octet-stream');
+        const url = blob ? URL.createObjectURL(blob) : item.invoice.dataUrl;
         const link = document.createElement('a');
-        link.href = item.invoice.dataUrl;
+        link.href = url;
         link.download = item.invoice.name || `facture-${item.id}`;
         document.body.appendChild(link);
         link.click();
         document.body.removeChild(link);
+        if (blob) {
+          setTimeout(() => URL.revokeObjectURL(url), 1000);
+        }
         showToast('Téléchargement de la facture lancé');
       } catch (err) {
         showToast('Erreur téléchargement : ' + err.message);
@@ -1608,8 +1881,8 @@
       document.getElementById('log-form-title').textContent = 'Nouvelle intervention';
       document.getElementById('intervention-form').reset();
       document.getElementById('int-id').value = '';
-      currentFormInvoice = null;
-      renderInvoiceFormPreview();
+      document.getElementById('int-supplier').value = '';
+      document.getElementById('int-order-number').value = '';
       document.getElementById('int-date').value = new Date().toISOString().split('T')[0];
       const targetId = vehicleId || state.selectedVehicleId || state.vehicles[0]?.id;
       const veh = state.vehicles.find((v) => v.id === targetId);
@@ -1628,13 +1901,13 @@
       document.getElementById('int-km').value = item.km || 0;
       document.getElementById('int-type').value = item.type || 'Autre';
       document.getElementById('int-cost').value = item.cost || '';
-      document.getElementById('int-next-km').value = item.nextKm || '';
-      document.getElementById('int-next-date').value = item.nextDate || '';
+      document.getElementById('int-supplier').value = item.supplier || '';
+      document.getElementById('int-order-number').value = item.orderNumber || '';
+      const nextKmEl = document.getElementById('int-next-km');
+      const nextDateEl = document.getElementById('int-next-date');
+      if (nextKmEl) nextKmEl.value = item.nextKm || '';
+      if (nextDateEl) nextDateEl.value = item.nextDate || '';
       document.getElementById('int-notes').value = item.notes || '';
-      currentFormInvoice = item.invoice && item.invoice.dataUrl ? { ...item.invoice } : null;
-      const invoiceInput = document.getElementById('int-invoice');
-      if (invoiceInput) invoiceInput.value = '';
-      renderInvoiceFormPreview();
 
       const radioVal = item.executor === 'garage' ? 'garage' : 'diy';
       const radio = document.querySelector(`input[name="int-executor"][value="${radioVal}"]`);
@@ -1653,6 +1926,9 @@
       const executor = document.querySelector('input[name="int-executor"]:checked')?.value || 'diy';
       const kmVal = Number(document.getElementById('int-km').value) || 0;
       const vehicleId = document.getElementById('int-vehicle').value;
+      const existing = state.interventions.find((i) => i.id === id);
+      const nextKmEl = document.getElementById('int-next-km');
+      const nextDateEl = document.getElementById('int-next-date');
 
       const record = {
         id,
@@ -1664,10 +1940,11 @@
         executor,
         garageName: executor === 'garage' ? document.getElementById('int-garage-name').value.trim() : '',
         garageAddress: executor === 'garage' ? document.getElementById('int-garage-address').value.trim() : '',
-        nextKm: Number(document.getElementById('int-next-km').value) || 0,
-        nextDate: document.getElementById('int-next-date').value,
-        notes: document.getElementById('int-notes').value.trim(),
-        invoice: currentFormInvoice && currentFormInvoice.dataUrl ? { ...currentFormInvoice } : null
+        supplier: document.getElementById('int-supplier').value.trim(),
+        orderNumber: document.getElementById('int-order-number').value.trim(),
+        nextKm: nextKmEl ? (Number(nextKmEl.value) || 0) : (existing?.nextKm || 0),
+        nextDate: nextDateEl ? nextDateEl.value : (existing?.nextDate || ''),
+        notes: document.getElementById('int-notes').value.trim()
       };
 
       const existingIdx = state.interventions.findIndex((i) => i.id === id);
@@ -1677,7 +1954,6 @@
         state.interventions.push(record);
       }
 
-      // Met à jour automatiquement le kilométrage du véhicule si supérieur
       const veh = state.vehicles.find((v) => v.id === vehicleId);
       if (veh && kmVal > (Number(veh.km) || 0)) {
         veh.km = kmVal;
@@ -1687,7 +1963,6 @@
       }
 
       state.selectedVehicleId = vehicleId;
-      currentFormInvoice = null;
       saveState();
       document.getElementById('int-id').value = '';
       setView('garage');
@@ -1701,7 +1976,6 @@
       showToast('Intervention supprimée');
     }
 
-    // Préparation formulaire pièce récurrente
     function prepareNewPart(vehicleId) {
       document.getElementById('part-form-title').textContent = 'Nouvelle référence de pièce';
       document.getElementById('part-form').reset();
@@ -1776,7 +2050,6 @@
       showToast('Référence supprimée');
     }
 
-    // Copie rapide d'une référence de pièce
     function copyText(text) {
       if (!text) return;
       const textarea = document.createElement('textarea');
@@ -1792,7 +2065,6 @@
       document.body.removeChild(textarea);
     }
 
-    // Export JSON pour sauvegarde locale sur le Mac
     function exportData() {
       try {
         const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
@@ -1810,7 +2082,6 @@
       }
     }
 
-    // Import JSON depuis un fichier local
     function importData(event) {
       const file = event.target.files?.[0];
       if (!file) return;
@@ -1822,12 +2093,14 @@
           state = {
             selectedVehicleId: parsed.selectedVehicleId || null,
             vehicles: parsed.vehicles,
-            interventions: Array.isArray(parsed.interventions) ? parsed.interventions : [],
+            interventions: Array.isArray(parsed.interventions)
+              ? parsed.interventions.map(sanitizeIntervention).filter(Boolean)
+              : [],
             parts: Array.isArray(parsed.parts) ? parsed.parts : []
           };
           saveState();
           renderGarage();
-          showToast('Données JSON importées avec succès');
+          showToast('Données JSON importées (pièces jointes PDF nettoyées)');
         } catch (err) {
           showToast('Import impossible : ' + err.message);
         }
@@ -1836,13 +2109,11 @@
       event.target.value = '';
     }
 
-    // Formatage monétaire en euros
     function formatEuro(val) {
       const num = Number(val) || 0;
       return num.toLocaleString('fr-FR', { style: 'currency', currency: 'EUR' });
     }
 
-    // Échappement HTML pour éviter tout souci d'affichage ou d'injection
     function escapeHtml(str) {
       return String(str ?? '')
         .replace(/&/g, '&amp;')
@@ -1852,17 +2123,9 @@
         .replace(/'/g, '&#39;');
     }
 
-    // Démarrage propre de l'interface
     document.addEventListener('DOMContentLoaded', function () {
       renderGarage();
     });
-
-    // Enregistrement du Service Worker pour le mode application (PWA)
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', () => {
-        navigator.serviceWorker.register('./sw.js').catch((err) => console.log('SW:', err));
-      });
-    }
   </script>
 </body>
 </html>
